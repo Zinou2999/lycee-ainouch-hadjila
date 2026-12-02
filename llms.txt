@@ -1,0 +1,30 @@
+# ثانوية الشهيدة عينوش حجيلة (Lycée Ainouch Hadjila)
+
+> الموقع التعريفي لثانوية الشهيدة عينوش حجيلة بقرية تكرمطاث، بلدية أحنيف، دائرة مشدالة، ولاية البويرة، الجزائر.
+
+## نبذة تعريفية (Overview)
+ثانوية الشهيدة عينوش حجيلة مؤسسة تعليمية ثانوية عمومية جزائرية، تابعة لمديرية التربية لولاية البويرة، أُنشئت لتوفير التعليم الثانوي لأبناء بلدية أحنيف والقرى المجاورة في بيئة تربوية ملائمة.
+
+## الشعب والمسارات الدراسية (Academic Streams)
+- [علوم تجريبية](https://lycee-ainouche-hadjila.vercel.app/#streams): دراسة معمقة في الرياضيات، العلوم الفيزيائية، وعلوم الطبيعة والحياة.
+- [تسيير واقتصاد](https://lycee-ainouche-hadjila.vercel.app/#streams): دراسة المحاسبة والمالية، الاقتصاد والمانجمنت، والقانون.
+- [آداب وفلسفة](https://lycee-ainouche-hadjila.vercel.app/#streams): دراسة الفلسفة، الأدب العربي واللغات والعلوم الإنسانية.
+- [لغات أجنبية](https://lycee-ainouche-hadjila.vercel.app/#streams): دراسة مكثفة للغات الحية (العربية، الفرنسية، الإنجليزية، والإسبانية أو الألمانية).
+
+## سيرة الشهيدة عينوش عائشة المدعوة «حجيلة» (Biography)
+- [سيرة الشهيدة](https://lycee-ainouche-hadjila.vercel.app/#martyr): رمز وطني للتضحية والفداء إبان ثورة التحرير الجزائرية المظفرة (1954-1962). خُلّد اسمها بإطلاقه على هذا الصرح العلمي والتربوي.
+
+## الموقع الجغرافي والاتصال (Location & Contact)
+- الموقع: قرية تكرمطاث، بلدية أحنيف، دائرة مشدالة، ولاية البويرة 10023، الجزائر.
+- خط العرض: 36.3315 | خط الطول: 4.2486
+- خرائط جوجل: https://maps.app.goo.gl/DTpbqEebx8azoFHv5
+- صفحة الفيسبوك: https://www.facebook.com/AhnifLycee
+
+## أقسام الموقع الرئيسية (Navigation)
+- [الرئيسية](https://lycee-ainouche-hadjila.vercel.app/#home)
+- [عن الثانوية](https://lycee-ainouche-hadjila.vercel.app/#about)
+- [سيرة الشهيدة](https://lycee-ainouche-hadjila.vercel.app/#martyr)
+- [الشعب المتوفرة](https://lycee-ainouche-hadjila.vercel.app/#streams)
+- [طاقم الأساتذة](https://lycee-ainouche-hadjila.vercel.app/#teachers)
+- [التلاميذ النجباء](https://lycee-ainouche-hadjila.vercel.app/#top-students)
+- [معلومات التواصل](https://lycee-ainouche-hadjila.vercel.app/#contact)

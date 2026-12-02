@@ -1,0 +1,33 @@
+# robots.txt for lycee-ainouch-hadjila
+# https://lycee-ainouche-hadjila.vercel.app/
+
+User-agent: *
+Allow: /
+Disallow: /admin
+Disallow: /_extracted/
+Disallow: /_favtools/
+
+# AI Search & LLM Crawlers (Allow indexing for Generative Search)
+User-agent: Google-Extended
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: anthropic-ai
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+# Sitemap Location
+Sitemap: https://lycee-ainouche-hadjila.vercel.app/sitemap.xml
